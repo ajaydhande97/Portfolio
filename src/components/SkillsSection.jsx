@@ -1,45 +1,41 @@
 function SkillsSection(){
 
-  const skills = [
+ const skills = [
 
-    {
-      title:"Languages",
-      value:"Java, C++"
-    },
+{
+title: "ERP & Manufacturing Systems",
+value: "SAP S/4 HANA, Production Planning, Shop Floor Management, MES, SCADA Systems"
+},
 
-    {
-      title:"Core Concepts",
-      value:"DSA, OOP"
-    },
+{
+title: "Paint Shop Technologies",
+value: "Liquid Painting (Robotic, Reciprocator, Sames Aero-bell), Powder Coating (ITW Gema), PT (Phosphating), ECED, ACED, PVC Sealer Applications, Hanger Design"
+},
 
-    {
-      title:"Backend",
-      value:"Spring Boot, REST API"
-    },
+{
+title: "Operational Excellence",
+value: "OEE/OLE Monitoring, Lean Manufacturing, TPM, Kaizen, Continuous Improvement, Process Optimization, Cost Reduction Initiatives"
+},
 
-    {
-      title:"Frontend",
-      value:"HTML5, CSS3, JavaScript, ReactJS, Bootstrap"
-    },
+{
+title: "Engineering & Digital Tools",
+value: "AutoCAD, CAD/CAM, Pro-E, Advanced MS Excel, Power BI, Power Apps, Power Automate"
+},
 
-    {
-      title:"Database",
-      value:"MySQL, MongoDB"
-    },
+{
+title: "Management Skills",
+value: "Vendor Development & Management, Inventory Control, Team Leadership, Manpower Management, Cross-Functional Coordination, Manufacturing Productivity"
+}
 
-    {
-      title:"Tools",
-      value:"Git, GitHub, Postman, API Testing"
-    }
+];
 
-  ]
 
   return(
 
     <div className="container py-5" id="skills">
 
       <h1 className="section-title">
-        Technical Skills
+        Skills & Qualities
       </h1>
 
       <div className="row">

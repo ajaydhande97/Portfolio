@@ -1,6 +1,6 @@
-function ContactSection(){
+function ContactSection() {
 
-  return(
+  return (
 
     <div className="container py-5" id="contact">
 
@@ -13,7 +13,7 @@ function ContactSection(){
         <h1
           className="fw-bold"
           style={{
-            fontSize:"32px"
+            fontSize: "32px"
           }}
         >
           Get In Touch
@@ -22,7 +22,7 @@ function ContactSection(){
         <h3
           className="text-primary mt-4"
           style={{
-            fontSize:"22px"
+            fontSize: "22px"
           }}
         >
           Contact Information
@@ -32,62 +32,42 @@ function ContactSection(){
 
           <li
             style={{
-              fontSize:"19px",
-              lineHeight:"40px",
-              marginBottom:"18px"
+              fontSize: "19px",
+              lineHeight: "40px",
+              marginBottom: "18px"
             }}
           >
-            <strong>Phone:</strong>
-            {' '}
-            +91 8007350155
+            <strong>Name:</strong> Ajay S Dhande
           </li>
 
           <li
             style={{
-              fontSize:"19px",
-              lineHeight:"40px",
-              marginBottom:"18px"
+              fontSize: "19px",
+              lineHeight: "40px",
+              marginBottom: "18px"
             }}
           >
-            <strong>Email:</strong>
-            {' '}
-            tejasdhande1703@gmail.com
+            <strong>Phone:</strong> +91 8605479656
           </li>
 
           <li
             style={{
-              fontSize:"19px",
-              lineHeight:"40px",
-              marginBottom:"18px"
+              fontSize: "19px",
+              lineHeight: "40px",
+              marginBottom: "18px"
             }}
           >
-            <strong>LinkedIn:</strong>
-            {' '}
-            linkedin.com/in/tejas-dhande-193ab3268/
+            <strong>Email:</strong> dhandeajay97@gmail.com
           </li>
 
           <li
             style={{
-              fontSize:"19px",
-              lineHeight:"40px",
-              marginBottom:"18px"
+              fontSize: "19px",
+              lineHeight: "40px",
+              marginBottom: "18px"
             }}
           >
-            <strong>GitHub:</strong>
-            {' '}
-            github.com/tejasdhande17
-          </li>
-
-          <li
-            style={{
-              fontSize:"19px",
-              lineHeight:"40px",
-              marginBottom:"18px"
-            }}
-          >
-            <strong>LeetCode:</strong>
-            {' '}
-            leetcode.com/tejasdhande17
+            <strong>LinkedIn:</strong> linkedin.com/in/ajay-dhande-a77322230
           </li>
 
         </ul>
@@ -95,23 +75,14 @@ function ContactSection(){
         <div className="mt-4">
 
           <a
-            href="mailto:tejasdhande1703@gmail.com"
+            href="mailto:dhandeajay97@gmail.com"
             className="btn btn-primary me-3"
           >
             Send Email
           </a>
 
           <a
-            href="https://github.com/tejasdhande17"
-            target="_blank"
-            rel="noreferrer"
-            className="btn btn-dark me-3"
-          >
-            GitHub
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/tejas-dhande-193ab3268/"
+            href="https://www.linkedin.com/in/ajay-dhande-a77322230/"
             target="_blank"
             rel="noreferrer"
             className="btn btn-info"
@@ -125,7 +96,7 @@ function ContactSection(){
 
     </div>
 
-  )
+  );
 }
 
-export default ContactSection
+export default ContactSection;

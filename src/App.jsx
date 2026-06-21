@@ -1,37 +1,34 @@
-import NavbarComponent from './components/NavbarComponent'
-import HeroSection from './components/HeroSection'
-import EducationSection from './components/EducationSection'
-import SkillsSection from './components/SkillsSection'
-import ProjectsSection from './components/ProjectsSection'
-import PublicationSection from './components/PublicationSection'
-import ContactSection from './components/ContactSection'
-import FooterSection from './components/FooterSection'
+import NavbarComponent from "./components/NavbarComponent";
+import HeroSection from "./components/HeroSection";
+import ExperienceSection from "./components/ExperienceSection";
+import SkillsSection from "./components/SkillsSection";
+import AchievementSection from "./components/AchievementSection";
+import EducationSection from "./components/EducationSection";
+import ContactSection from "./components/ContactSection";
+import FooterSection from "./components/FooterSection";
 
-function App(){
-
-  return(
-
-    <div>
+function App() {
+  return (
+    <div id="portfolio">
 
       <NavbarComponent />
 
       <HeroSection />
 
-      <EducationSection />
+      <ExperienceSection />
 
       <SkillsSection />
 
-      <ProjectsSection />
+      <AchievementSection />
 
-      <PublicationSection />
+      <EducationSection />
 
       <ContactSection />
 
       <FooterSection />
 
     </div>
-
-  )
+  );
 }
 
-export default App
+export default App;

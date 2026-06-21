@@ -1,4 +1,5 @@
 import React from "react";
+import AjayImage from "../assets/Ajay.jpeg";
 
 function HeroSection() {
   return (
@@ -10,34 +11,29 @@ function HeroSection() {
         overflow: "hidden",
       }}
     >
-
-      {/* HERO SECTION */}
       <div
         className="container-fluid"
         style={{
           padding: "70px 60px",
         }}
       >
-
         <div className="row align-items-center justify-content-center g-5">
 
           {/* LEFT SIDE */}
           <div className="col-lg-5">
-
             <div
               style={{
                 textAlign: "center",
               }}
             >
-
               {/* IMAGE */}
               <img
-                src="/profile.jpg"
-                alt="profile"
+                src={AjayImage}
+                alt="Ajay Dhande"
                 className="img-fluid"
                 style={{
-                  width: "300px",
-                  height: "300px",
+                  width: "350px",
+                  height: "350px",
                   borderRadius: "50%",
                   objectFit: "cover",
                   border: "6px solid #dbeafe",
@@ -54,7 +50,7 @@ function HeroSection() {
                   marginTop: "30px",
                 }}
               >
-                Tejas Dhande
+                Ajay Dhande
               </h1>
 
               {/* ROLE */}
@@ -66,82 +62,13 @@ function HeroSection() {
                   marginTop: "15px",
                 }}
               >
-                Java Full Stack Developer
+                Assistant Manager
               </h2>
-
-              {/* STACK */}
-              <p
-                style={{
-                  fontSize: "22px",
-                  color: "#374151",
-                  marginTop: "20px",
-                  lineHeight: "38px",
-                }}
-              >
-                Java | Spring Boot | ReactJS | REST APIs |
-                MySQL | DSA | GitHub
-              </p>
-
-              {/* BUTTONS */}
-              <div className="d-flex justify-content-center gap-3 mt-4">
-
-                {/* GITHUB */}
-                <a
-                  href="https://github.com/tejasdhande17"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-light px-4 py-3"
-                  style={{
-                    border: "2px solid #dbeafe",
-                    borderRadius: "12px",
-                    fontSize: "18px",
-                    fontWeight: "600",
-                  }}
-                >
-                  GitHub
-                </a>
-
-                {/* LINKEDIN */}
-                <a
-                  href="https://www.linkedin.com/in/tejas-dhande-193ab3268/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-light px-4 py-3"
-                  style={{
-                    border: "2px solid #dbeafe",
-                    borderRadius: "12px",
-                    fontSize: "18px",
-                    fontWeight: "600",
-                  }}
-                >
-                  LinkedIn
-                </a>
-
-                {/* LEETCODE */}
-                <a
-                  href="https://leetcode.com/u/tejasdhande17/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-light px-4 py-3"
-                  style={{
-                    border: "2px solid #dbeafe",
-                    borderRadius: "12px",
-                    fontSize: "18px",
-                    fontWeight: "600",
-                  }}
-                >
-                  LeetCode
-                </a>
-
-              </div>
-
             </div>
-
           </div>
 
           {/* RIGHT SIDE */}
           <div className="col-lg-7">
-
             <div
               style={{
                 background: "white",
@@ -150,8 +77,6 @@ function HeroSection() {
                 boxShadow: "0 8px 25px rgba(0,0,0,0.06)",
               }}
             >
-
-              {/* TITLE */}
               <h2
                 style={{
                   fontSize: "40px",
@@ -160,48 +85,43 @@ function HeroSection() {
                   marginBottom: "35px",
                 }}
               >
-                Career Objective
+                Professional Synopsis
               </h2>
 
-              {/* CONTENT */}
               <ul
                 style={{
                   fontSize: "20px",
-                  lineHeight: "60px",
+                  lineHeight: "45px",
                   color: "#111827",
                   paddingLeft: "28px",
                   marginBottom: "0",
                 }}
               >
-
                 <li>
-                  Passionate Java Full Stack Developer with knowledge
-                  of Java, Spring Boot, ReactJS, REST APIs and database technologies.
+                  Dedicated and results-oriented Mechanical Engineer with 9+ years of experience in Paint Shop Operations.
                 </li>
 
                 <li>
-                  Skilled in building user-friendly web applications using modern frontend and backend technologies.
+                  Specialized in Liquid Painting (Robotic, Reciprocator, Sames Aero-bell), Powder Coating (ITW Gema), PT (Phosphating), ECED and ACED Coating.
                 </li>
 
                 <li>
-                  Good understanding of Object-Oriented Programming, Data
-                  Structures & Algorithms, RESTful API development, and database
-                  management systems.
+                  Experienced in PVC Sealer Applications, Hanger Design, and handling CRCA, BHS, and SAP substrates.
                 </li>
-                
+
                 <li>
-                  Enthusiastic about solving real-world problems, writing clean
-                  and efficient code, and continuously learning emerging
-                  technologies.
+                  Skilled in SCADA, TPM, Team Management, Process Improvement, and Manufacturing Excellence.
+                </li>
+
+                <li>
+                  Proven ability to improve productivity, reduce costs, and enhance quality through continuous improvement initiatives.
                 </li>
               </ul>
 
             </div>
-
           </div>
 
         </div>
-
       </div>
     </div>
   );

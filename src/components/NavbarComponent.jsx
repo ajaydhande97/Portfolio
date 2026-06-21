@@ -1,41 +1,41 @@
-import jsPDF from 'jspdf'
-import html2canvas from 'html2canvas'
+import jsPDF from "jspdf";
+import html2canvas from "html2canvas";
 
-function NavbarComponent(){
+function NavbarComponent() {
 
   const downloadPDF = () => {
 
-    const input = document.getElementById('portfolio')
+    const input = document.getElementById("portfolio");
 
-    html2canvas(input,{
-      scale:2
-    }).then((canvas)=>{
+    html2canvas(input, {
+      scale: 2
+    }).then((canvas) => {
 
-      const imgData = canvas.toDataURL('image/png')
+      const imgData = canvas.toDataURL("image/png");
 
-      const pdf = new jsPDF('p','mm','a4')
+      const pdf = new jsPDF("p", "mm", "a4");
 
-      const pdfWidth = pdf.internal.pageSize.getWidth()
+      const pdfWidth = pdf.internal.pageSize.getWidth();
 
       const pdfHeight =
-        (canvas.height * pdfWidth) / canvas.width
+        (canvas.height * pdfWidth) / canvas.width;
 
       pdf.addImage(
         imgData,
-        'PNG',
+        "PNG",
         0,
         0,
         pdfWidth,
         pdfHeight
-      )
+      );
 
-      pdf.save('Tejas_Dhande_Portfolio.pdf')
+      pdf.save("Ajay_Dhande_Portfolio.pdf");
 
-    })
+    });
 
-  }
+  };
 
-  return(
+  return (
 
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
 
@@ -45,11 +45,11 @@ function NavbarComponent(){
           className="navbar-brand fw-bold"
           href="#home"
           style={{
-            fontSize:"32px",
-            color:"white"
+            fontSize: "30px",
+            color: "white"
           }}
         >
-          Tejas Dhande
+          Ajay Dhande
         </a>
 
         <button
@@ -61,13 +61,16 @@ function NavbarComponent(){
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        <div className="collapse navbar-collapse" id="navbarNav">
+        <div
+          className="collapse navbar-collapse"
+          id="navbarNav"
+        >
 
           <ul className="navbar-nav ms-auto">
 
             <li className="nav-item">
-              <a className="nav-link text-white fs-5" href="#education">
-                Education
+              <a className="nav-link text-white fs-5" href="#experience">
+                Experience
               </a>
             </li>
 
@@ -78,14 +81,14 @@ function NavbarComponent(){
             </li>
 
             <li className="nav-item">
-              <a className="nav-link text-white fs-5" href="#projects">
-                Projects
+              <a className="nav-link text-white fs-5" href="#achievement">
+                Achievements
               </a>
             </li>
 
             <li className="nav-item">
-              <a className="nav-link text-white fs-5" href="#publication">
-                Publication
+              <a className="nav-link text-white fs-5" href="#education">
+                Education
               </a>
             </li>
 
@@ -95,22 +98,19 @@ function NavbarComponent(){
               </a>
             </li>
 
-            {/* DOWNLOAD RESUME */}
             <li className="nav-item ms-3">
-
               <a
-                href="/Tejas_Dhande_CV.pdf"
-                download="Tejas_Dhande_CV.pdf"
+                href="/Ajay_Dhande_CV.pdf"
+                download="Ajay_Dhande_CV.pdf"
                 className="btn btn-primary px-4 py-2"
                 style={{
-                  borderRadius:"10px",
-                  fontSize:"17px",
-                  fontWeight:"600"
+                  borderRadius: "10px",
+                  fontSize: "17px",
+                  fontWeight: "600"
                 }}
               >
                 Download Resume
               </a>
-
             </li>
 
           </ul>
@@ -121,7 +121,8 @@ function NavbarComponent(){
 
     </nav>
 
-  )
+  );
+
 }
 
-export default NavbarComponent
+export default NavbarComponent;
