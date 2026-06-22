@@ -8,7 +8,7 @@ function NavbarComponent() {
     const input = document.getElementById("portfolio");
 
     html2canvas(input, {
-      scale: 2
+      scale: 2,
     }).then((canvas) => {
 
       const imgData = canvas.toDataURL("image/png");
@@ -36,7 +36,6 @@ function NavbarComponent() {
   };
 
   return (
-
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
 
       <div className="container">
@@ -46,7 +45,7 @@ function NavbarComponent() {
           href="#home"
           style={{
             fontSize: "30px",
-            color: "white"
+            color: "white",
           }}
         >
           Ajay Dhande
@@ -65,7 +64,6 @@ function NavbarComponent() {
           className="collapse navbar-collapse"
           id="navbarNav"
         >
-
           <ul className="navbar-nav ms-auto">
 
             <li className="nav-item">
@@ -98,15 +96,16 @@ function NavbarComponent() {
               </a>
             </li>
 
+            {/* Resume Download */}
             <li className="nav-item ms-3">
               <a
-                href="/Ajay_Dhande_CV.pdf"
-                download="Ajay_Dhande_CV.pdf"
+                href="/Ajay S Dhande_CV.pdf"
+                download
                 className="btn btn-primary px-4 py-2"
                 style={{
                   borderRadius: "10px",
                   fontSize: "17px",
-                  fontWeight: "600"
+                  fontWeight: "600",
                 }}
               >
                 Download Resume
@@ -114,15 +113,12 @@ function NavbarComponent() {
             </li>
 
           </ul>
-
         </div>
 
       </div>
 
     </nav>
-
   );
-
 }
 
 export default NavbarComponent;
